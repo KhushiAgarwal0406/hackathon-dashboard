@@ -11,7 +11,7 @@ function Landing() {
         <section className="grid items-center gap-10 md:grid-cols-2">
           <div>
             <p className="mb-4 inline-block rounded-full bg-indigo-100 px-4 py-2 text-sm font-semibold text-indigo-700">
-              Smart Study App
+              Hackathon Practice Project
             </p>
 
             <h1 className="text-4xl font-extrabold leading-tight text-slate-900 md:text-5xl">
@@ -24,7 +24,7 @@ function Landing() {
             </p>
 
             <div className="mt-8 flex gap-4">
-              <Button>Start Planning</Button>
+              <Button>Create My Plan</Button>
 
               <button className="rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-700 transition hover:bg-white">
                 View Demo
@@ -47,6 +47,10 @@ function Landing() {
                 title="Operating System Deadlocks"
                 description="Study deadlock conditions, prevention, avoidance, and Banker's algorithm."
               />
+                <Card
+                title="Computer Networks"
+                description="Revise OSI model, TCP/IP, routing, and subnetting basics."
+                />
             </div>
           </div>
         </section>
